@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Generator Prompt Worksheet Anak</title>
+<meta name="description" content="Generator Prompt Worksheet">
+<link rel="icon" type="image/png" href="Mafaza_GP.png">
+<link rel="apple-touch-icon" href="Mafaza_GP.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mafaza GP">
+<meta property="og:title" content="Mafaza GP - Generator Prompt">
+<meta property="og:description" content="Generator Prompt Worksheet">
+<meta property="og:url" content="https://Mafaza-AI.github.io/Worksheet-GP/">
+<meta property="og:image" content="https://Mafaza-AI.github.io/Worksheet-GP/Mafaza_GP.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<meta name="twitter:card" content="summary">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eaf6ff;--card:#fff;--ink:#1d2b3a;--mute:#566a7d;--line:#bcd9ee;--blue:#2f7fd1;--red:#d93a3a;--yellow:#ffd23f;--green:#3da35d;--out:#fffbea;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10202e;--card:#182c3e;--ink:#eaf3fb;--mute:#9fb6c9;--line:#2c4a63;--blue:#6db3f5;--red:#ff7a7a;--yellow:#ffd23f;--green:#6fcf8c;--out:#1c3144;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10202e;--card:#182c3e;--ink:#eaf3fb;--mute:#9fb6c9;--line:#2c4a63;--blue:#6db3f5;--red:#ff7a7a;--yellow:#ffd23f;--green:#6fcf8c;--out:#1c3144;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Nunito,system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+h1{font:600 28px/1.15 Fredoka,system-ui,sans-serif;margin:8px 0 4px;color:var(--blue)}
+.sub{color:var(--mute);margin:0 0 20px}
+fieldset{background:var(--card);border:2px solid var(--line);border-radius:18px;margin:0 0 14px;padding:14px 16px 16px}
+legend{font:600 17px Fredoka,system-ui,sans-serif;padding:2px 12px;background:var(--yellow);color:#3a2d00;border-radius:999px}
+label{display:flex;gap:8px;align-items:flex-start;padding:5px 0;cursor:pointer}
+input[type=checkbox],input[type=radio]{margin-top:5px;accent-color:var(--blue);width:18px;height:18px;flex:none}
+input[type=text],input[type=number],select{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:9px 12px;margin-top:6px}
+input:focus,select:focus,button:focus-visible,textarea:focus{outline:3px solid var(--blue);outline-offset:1px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 16px}
+.hint{color:var(--mute);font-size:14px;margin:4px 0 0}
+.sel{display:none;margin-top:8px;padding-left:2px}.sel.on{display:block}
+#ta.on{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 10px}#ta label{font-size:14px;line-height:1.3;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:8px 8px}#ta label:has(input:checked){border-color:var(--blue)}
+#blk.on{display:flex;flex-wrap:wrap;gap:8px 10px}#blk .hint{flex-basis:100%;margin:0}#blk label{font-size:14px;line-height:1.3;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:8px 12px;align-items:center}#blk label input{margin-top:0}#blk label:has(input:checked){border-color:var(--blue)}
+.pg{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px;margin:12px 0}.pg h3{font:600 17px Fredoka,system-ui,sans-serif;margin:0 0 8px;color:var(--blue)}.pg textarea{min-height:190px}.pg button{margin-top:8px;padding:8px 18px;font-size:15px}
+.oth{display:flex;gap:10px;align-items:center;margin-top:8px}.oth label{white-space:nowrap;padding:0}.oth input[type=text]{margin-top:0;flex:1}
+.hd{display:flex;align-items:center;gap:14px;margin:6px 0 14px}.hd img{width:72px;height:72px;object-fit:contain;flex:none}.hd h1{margin:0 0 4px}.hd .sub{margin:0}
+.out{background:var(--out);border:2px dashed var(--blue);border-radius:18px;padding:14px;margin-top:18px}
+.out h2{font:600 20px Fredoka,system-ui,sans-serif;margin:0 0 8px}
+textarea{width:100%;min-height:340px;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px;resize:vertical}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;align-items:center}
+button{font:600 16px Fredoka,system-ui,sans-serif;border:0;border-radius:999px;padding:11px 22px;cursor:pointer;background:var(--red);color:#fff}
+button.alt{background:var(--blue)}
+#st{color:var(--green);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hd"><img src="Mafaza_GP.png" alt="Logo Mafaza GP" width="72" height="72"><div><h1>Generator Prompt Worksheet Anak</h1><p class="sub">Isi pilihan di bawah. Hasilnya satu prompt per halaman, langsung membuat gambar worksheet. Salin satu per satu ke AI gambar.</p></div></header>
+
+<fieldset><legend>1. Tema</legend>
+<label><input type="radio" name="tm" value="b" checked> Ide Sendiri</label>
+<div class="sel on" id="tb"><input type="text" id="tema" placeholder="Contoh: Pahlawan Nasional – Ki Hajar Dewantara"></div>
+<label><input type="radio" name="tm" value="a"> 9 Ide Tema dari AI</label>
+<div class="sel" id="ta"></div>
+<p class="hint">Untuk tokoh nyata, AI diminta memakai fakta umum yang akurat dan menandai “[perlu diverifikasi]” bila ragu.</p>
+</fieldset>
+
+<fieldset><legend>2. Jenis aktivitas</legend>
+<div class="grid" id="akt"></div>
+<div class="oth"><label><input type="checkbox" id="akl"> Lainnya:</label><input type="text" id="akx" placeholder="Ketik jenis aktivitas lain..." aria-label="Aktivitas lainnya"></div>
+</fieldset>
+
+<fieldset><legend>3. Usia &amp; kesulitan</legend>
+<select id="usia">
+<option value="PAUD 3-4 th: gambar besar, 1 instruksi, hitung 1-3, garis tracing tebal, tanpa membaca.">PAUD (3–4 th)</option>
+<option value="TK A 4-5 th: angka 1-5, huruf besar, kalimat maks 6 kata, cocokkan 2-3 pasang.">TK A (4–5 th)</option>
+<option value="TK B 5-6 th: angka 1-10, huruf besar+kecil, kalimat maks 10 kata, cocokkan 4-5 pasang." selected>TK B (5–6 th)</option>
+<option value="SD kelas 1-2 6-8 th: angka sampai 100, kalimat pendek, soal isian singkat.">SD kelas 1–2 (6–8 th)</option>
+</select>
+</fieldset>
+
+<fieldset><legend>4. Gaya halaman</legend>
+<label><input type="radio" name="gy" value="p"> Polos: hitam-putih, garis tebal, hemat tinta</label>
+<label><input type="radio" name="gy" value="b" checked> Berhias: border warna-warni, ilustrasi full color</label>
+<div class="sel on" id="blk">
+<p class="hint">Blok yang dipakai (lengkap di halaman Profil Tokoh; Contoh Warna juga di halaman Mewarnai):</p>
+<label><input type="checkbox" class="bl" value="Contoh Warna (gambar contoh + palet 5-7 titik warna)" checked> Contoh Warna</label>
+<label><input type="checkbox" class="bl" value="Fakta Unik (4-5 kotak info beraksen warna)" checked> Fakta Unik</label>
+<label><input type="checkbox" class="bl" value="Hal-Hal Penting (3-6 kartu bergambar + 1 kalimat pendek)" checked> Hal-Hal Penting</label>
+<label><input type="checkbox" class="bl" value="Cerita Singkat (4-5 kalimat sesuai usia + ilustrasi)" checked> Cerita Singkat</label>
+</div>
+</fieldset>
+
+<fieldset><legend>5. Kolom identitas</legend>
+<select id="idn">
+<option value="Tanpa kolom">Tanpa kolom</option>
+<option value="Nama">Nama</option>
+<option value="Nama &amp; Kelas">Nama &amp; Kelas</option>
+<option value="Nama, Kelas &amp; Tanggal" selected>Nama, Kelas &amp; Tanggal</option>
+</select>
+</fieldset>
+
+<fieldset><legend>6. Branding</legend>
+<label><input type="radio" name="br" value="n" checked> Tidak</label>
+<label><input type="radio" name="br" value="y"> Ya</label>
+<div class="sel" id="brb"><input type="text" id="brt" placeholder="Teks branding, mis. “Kelas Ceria – Bu Sari”"></div>
+</fieldset>
+
+<fieldset><legend>7. Bundling</legend>
+<label><input type="radio" name="bd" value="n" checked> Tidak: jumlah halaman = jumlah aktivitas</label>
+<label><input type="radio" name="bd" value="y"> Ya: paket sampul + halaman isi</label>
+<div class="sel" id="bdb">
+<label style="display:block">Jumlah halaman isi<input type="number" id="jml" min="1" max="30" value="5"></label>
+<label style="display:block">Nama brand (boleh kosong)<input type="text" id="brn"></label>
+<label><input type="checkbox" id="kunci"> Sertakan kunci jawaban untuk guru/orang tua</label>
+</div>
+</fieldset>
+
+<fieldset><legend>8. Orientasi</legend>
+<label><input type="radio" name="or" value="p" checked> Portrait (vertikal)</label>
+<label><input type="radio" name="or" value="l"> Landscape (horizontal)</label>
+<p class="hint">Ukuran Square selalu persegi, jadi orientasi diabaikan.</p>
+</fieldset>
+
+<fieldset><legend>9. Ukuran kertas</legend>
+<div class="grid">
+<label><input type="radio" name="kz" value="A4" checked> A4 (21,0 × 29,7 cm)</label>
+<label><input type="radio" name="kz" value="F4"> F4 (21,5 × 33,0 cm)</label>
+<label><input type="radio" name="kz" value="Letter"> Letter (21,6 × 27,9 cm)</label>
+<label><input type="radio" name="kz" value="Square"> Square (21,0 × 21,0 cm)</label>
+</div>
+</fieldset>
+
+<div class="out"><h2>Prompt per halaman</h2><p class="hint" id="cnt"></p><div id="cards"></div><div class="bar"><button id="cp">Salin semua</button><button class="alt" id="dl">Unduh .txt</button><span id="st" role="status"></span></div></div>
+</div>
+
+<script>
+const AK=["Belajar Huruf (tracing + lingkari gambar berawalan huruf)","Berhitung (hitung gambar, tulis jumlah)","Mengenal Bentuk (tarik garis benda ke bentuk)","Mewarnai (line art besar)","Labirin / Puzzle","Aktivitas Sains (urutkan tahap 1-4)","Jigsaw & Konstruksi (gunting-tempel)","Mencocokkan Angka (tracing + tarik garis)","Mencocokkan Huruf (besar-kecil)","Soal Tematik (emosi/karakter)","Teka-Teki Logika (memilah, mana yang beda)","Kreativitas & Seni (lengkapi gambar)","Koding (ikuti panah)","Profil Tokoh (layout lengkap)"];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$("#akt").innerHTML=AK.map((a,i)=>`<label><input type="checkbox" class="ak" value="${a}" ${i==3?"checked":""}> ${a.split(" (")[0]}</label>`).join("");
+const val=n=>(document.querySelector(`input[name=${n}]:checked`)||{}).value;
+const THM=[["Binatang Peliharaan","Buah-Buahan Segar","Warna-Warni Pelangi","Kendaraan Favoritku","Bagian Tubuhku","Cuaca dan Hujan","Mainan Kesayanganku","Keluargaku","Bentuk di Sekitarku"],["Hewan di Kebun Binatang","Sayur dan Buah","Profesi di Sekitarku","Kendaraan Darat, Laut, Udara","Aku Anak Hebat (Emosi)","Rumahku Nyaman","Bunga dan Kupu-Kupu","Hari Kemerdekaan","Musim dan Cuaca"],["Pahlawan Nasional","Siklus Hidup Kupu-Kupu","Tata Surya dan Planet","Pakaian Adat Nusantara","Hidup Sehat dan Bersih","Cinta Lingkungan","Dunia Dinosaurus","Profesi Impianku","Keselamatan di Jalan Raya"],["Tokoh Proklamasi Kemerdekaan","Siklus Air","Rantai Makanan","Rumah Adat Indonesia","Hemat Energi dan Daur Ulang","Hewan Langka Indonesia","Perubahan Wujud Benda","R.A. Kartini dan Pendidikan","Gotong Royong dan Persatuan"]];
+function renderTa(){const k=val("ti"),l=THM[$("#usia").selectedIndex];$("#ta").innerHTML=l.map((t,i)=>`<label><input type="radio" name="ti" value="${t}" ${t==k?"checked":""}> ${t}</label>`).join("")}
+const AGE=[{l:"PAUD 3-4 tahun",d:"gambar besar, hanya 1 instruksi pendek, tanpa membaca, garis tracing sangat tebal",n:3,p:2,b:"3+",u:"PAUD (3+)"},{l:"TK A 4-5 tahun",d:"angka 1-5, huruf besar, kalimat maksimal 6 kata",n:5,p:3,b:"4+",u:"TK (4+)"},{l:"TK B 5-6 tahun",d:"angka 1-10, huruf besar dan kecil, kalimat maksimal 10 kata",n:10,p:5,b:"5+",u:"TK (5+)"},{l:"SD kelas 1-2 (6-8 tahun)",d:"angka sampai 100, kalimat pendek, soal isian singkat",n:20,p:6,b:"6+",u:"SD (6+)"}];
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const ACT=[
+c=>({t:"Belajar Huruf "+c.L,x:[`Tebalkan huruf ${c.L}.`,`Lingkari gambar berawalan huruf ${c.L}.`],d:`atas: huruf besar "${c.L}"${c.A>1?` dan huruf kecil "${c.L.toLowerCase()}"`:""} sangat besar dengan 2 baris tracing putus-putus tebal. Bawah: 6 gambar kartun bertema ${c.T}, sebagian berawalan ${c.L}, sebagian tidak, untuk dilingkari. Tanpa tulisan di bawah gambar.`}),
+c=>({t:"Ayo Berhitung",x:["Hitung gambarnya, lalu tulis jumlahnya."],d:`3 baris; tiap baris berisi kelompok gambar bertema ${c.T} dengan jumlah berbeda (antara 1 dan ${c.a.n}) dan satu kotak kosong besar di kanan untuk menulis jumlah.`}),
+c=>({t:"Mengenal Bentuk",x:["Tarik garis dari benda ke bentuknya."],d:`kolom kiri: ${c.a.p} benda bertema ${c.T} dengan bentuk dasar berbeda; kolom kanan: ${c.a.p} bentuk dasar besar (lingkaran, persegi, segitiga, persegi panjang) dengan urutan diacak; titik kecil di tiap sisi untuk menarik garis. Tanpa nama bentuk.`}),
+c=>{const w=!c.po&&c.bl.includes("Contoh Warna");return{t:"Ayo Mewarnai!",x:w?["Contoh Warna"]:[],d:`satu line art hitam-putih besar memenuhi sekitar 80% halaman: tokoh atau objek utama ${c.T} dengan latar ikon tema, garis tebal, area luas mudah diwarnai.${w?' Pojok kanan atas: kotak "Contoh Warna" berisi gambar contoh berwarna kecil dan palet 5-7 titik warna.':""}`}},
+c=>({t:"Labirin Seru",x:["Bantu temukan jalannya."],d:`satu labirin ${c.A==0?"sangat sederhana dengan jalur lebar":c.A==1?"sederhana":"sedang"}; titik awal berupa tokoh ${c.T} di kiri atas, tujuan berupa benda tema di kanan bawah. Tanpa tulisan di labirin.`}),
+c=>({t:"Urutkan Gambarnya",x:["Beri nomor 1 sampai 4 sesuai urutan."],d:`4 gambar tahapan proses sederhana yang berkaitan dengan ${c.T}, urutan diacak, masing-masing dengan kotak kosong untuk menulis nomor 1-4. Tanpa teks di gambar.`}),
+c=>({t:"Gunting dan Tempel",x:["Gunting potongannya, lalu tempel pada tempatnya."],d:`atas: ilustrasi besar ${c.T} yang tidak lengkap dengan 4 kotak kosong bergaris putus-putus; bawah: 4 potongan gambar yang cocok, dibatasi garis gunting putus-putus dengan ikon gunting kecil.`}),
+c=>({t:"Cocokkan Angka",x:["Tebalkan angka, lalu tarik garis ke jumlah gambar."],d:`${c.a.p} angka besar bergaris tracing putus-putus (1 sampai ${c.a.n}) di kiri; di kanan kelompok gambar ${c.T} dengan jumlah sesuai, urutan diacak; titik penghubung di kedua sisi.`}),
+c=>({t:"Cocokkan Huruf",x:["Tarik garis dari huruf besar ke huruf kecil."],d:`${c.a.p} pasang huruf besar (kiri) dan huruf kecil (kanan, urutan diacak) dalam balon atau kotak berwarna; hiasan kecil bertema ${c.T}.`}),
+c=>({t:"Soal Tematik",x:["Lingkari wajah yang sesuai dengan gambar."],d:`3 soal bergambar bertema ${c.T}: tiap soal berisi gambar situasi kecil dan 3 wajah tokoh dengan emosi berbeda (senang, sedih, marah) untuk dilingkari. Tanpa teks tambahan.`}),
+c=>({t:"Mana yang Berbeda?",x:["Beri tanda silang pada gambar yang berbeda."],d:`${c.A<2?3:4} baris; tiap baris berisi 4 gambar bertema ${c.T}, tiga sama dan satu berbeda.`}),
+c=>({t:"Ayo Berkreasi!",x:["Lengkapi gambarnya, lalu warnai."],d:`separuh gambar ${c.T} sudah jadi, separuh lainnya berupa garis putus-putus atau kotak kosong untuk dilengkapi; area kosong besar di bawah untuk menggambar tambahan.`}),
+c=>({t:"Ayo Berkoding",x:["Ikuti panah agar tokoh sampai ke tujuan."],d:`kisi ${c.A<2?"3x3":c.A==2?"4x4":"5x5"} dengan tokoh ${c.T} di kotak mulai dan benda tema di kotak tujuan; di bawah kisi ada deretan kotak kosong untuk menggambar atau menempel panah (atas, bawah, kiri, kanan) sebagai kode, dengan satu contoh urutan panah sudah terisi. Tanpa tulisan lain.`}),
+null];
+const prof=c=>{const U=c.T.toUpperCase();
+if(c.po)return{t:"PROFIL "+U,x:[],d:`halaman profil polos: hanya judul besar "PROFIL ${U}" di atas, kolom identitas, dan satu area aktivitas besar berupa line art tokoh atau ikon tema ${c.T} untuk diwarnai. Tanpa blok lain.`};
+const b=c.bl,x=["PROFIL",c.T,"Ayo Mengenal "+c.T,c.a.b,"Ayo Mewarnai!"],p=[`Atas: lencana usia bulat merah "${c.a.b}" di tengah-kanan; banner judul bertingkat: pita merah "PROFIL" + papan kayu nama besar biru "${c.T}" + pita kuning subjudul "Ayo Mengenal ${c.T}".`,`Tengah-kiri: kotak "Ayo Mewarnai!" berisi line art besar tokoh dengan latar bendera atau ikon tema.`];
+if(b.includes("Contoh Warna")){x.push("Contoh Warna");p.push(`Kanan atas: kotak "Contoh Warna" (gambar berwarna + palet 5-7 titik warna).`)}
+if(b.includes("Fakta Unik")){x.push("Fakta Unik");p.push(`Tengah-kanan: "Fakta Unik" 4-5 kotak info beraksen warna (ikon bulat berwarna + label + isi singkat).`)}
+if(b.includes("Hal-Hal Penting")){x.push("Hal-Hal Penting tentang "+c.T);p.push(`Bawah tengah: "Hal-Hal Penting tentang ${c.T}" berisi 3-6 kartu bergambar berjajar + 1 kalimat pendek tiap kartu.`)}
+if(b.includes("Cerita Singkat")){x.push("Cerita Singkat");p.push(`Bawah: "Cerita Singkat" balon teks putih di tengah (4-5 kalimat sesuai usia), ilustrasi di kiri dan kanan.`)}
+p.push('Latar langit biru, awan, rumput hijau, bunga putih. Isi fakta, kartu, dan cerita hanya fakta umum yang akurat (nama, tanggal lahir, jabatan, jasa); jika ragu tulis "[perlu diverifikasi]"; jangan mengarang.');
+return{t:"Profil "+c.T,x,d:p.join(" ")}};
+ACT[13]=prof;
+AK.push("Lainnya");ACT[14]=c=>{const k=$("#akx").value.trim()||"[isi aktivitas]";return{t:k,x:[],d:`aktivitas "${k}" bertema ${c.T}, dirancang sesuai usia: area kerja besar, gambar pendukung bertema, dan kotak jawaban atau garis tulis seperlunya.`}};
+let PG=[];
+function build(){
+const po=val("gy")=="p",bl=po?[]:$$(".bl:checked").map(x=>x.value.split(" (")[0]);
+const A=$("#usia").selectedIndex,a=AGE[A];
+const T=val("tm")=="b"?($("#tema").value.trim()||"[isi tema]"):(val("ti")||"[pilih tema]");
+if(document.activeElement.id=="akx"&&$("#akx").value.trim())$("#akl").checked=true;
+const ak=$$(".ak:checked").map(x=>AK.indexOf(x.value));if($("#akl").checked)ak.push(14);
+const br=val("br")=="y"?($("#brt").value.trim()||"[isi teks branding]"):"";
+const bd=val("bd")=="y",jml=Math.max(1,+$("#jml").value||1),brn=$("#brn").value.trim(),kunci=bd&&$("#kunci").checked;
+const iv=$("#idn").value;
+const idTx=iv=="Tanpa kolom"?[]:["Nama : ........"].concat(iv.includes("Kelas")?["Kelas : ........"]:[],iv.includes("Tanggal")?["Tanggal : ........"]:[]);
+const idt=idTx.length?`Kolom identitas di kiri atas: kotak bulat berbingkai biru dengan avatar kartun kecil, berisi teks ${idTx.map(s=>`"${s}"`).join(" dan ")}.`:"Tanpa kolom identitas.";
+const gaya=po?"Hitam-putih line art, garis tebal, tanpa warna isi, latar putih bersih, hemat tinta.":"Border warna-warni di tepi halaman, ilustrasi full color cerah, hiasan awan, rumput hijau, dan bunga putih di pinggir; area aktivitas tetap putih bersih agar mudah ditulis.";
+const P={A4:["A4",21,29.7],F4:["F4",21.5,33],Letter:["Letter",21.6,27.9],Square:["Square",21,21]},pk=P[val("kz")]||P.A4,sq=pk[0]=="Square",ls=val("or")=="l"&&!sq,[pw,ph]=ls?[pk[2],pk[1]]:[pk[1],pk[2]],f1=n=>n.toFixed(1).replace(".",","),PZ=`${pk[0]} ${sq?"persegi":ls?"landscape (horizontal)":"portrait (vertikal)"} (${f1(pw)} × ${f1(ph)} cm, rasio lebar:tinggi ${(pw/ph).toFixed(2)}:1)`;
+const foot=br?`Footer: ${po?"tulisan kecil":"papan kayu kecil"} di bagian bawah halaman bertuliskan "${br}".`:"";
+const wrap=(body,tx)=>`Buat SATU gambar lembar kerja anak, halaman kertas ${PZ}, siap cetak, margin aman 1 cm. Sesuaikan tata letak dengan bentuk dan orientasi halaman.
+Tema: ${T}. Usia: ${a.l} (${a.d}).
+Gaya: kartun chibi ceria, garis tepi tegas, mata besar, ramah anak. ${gaya}
+${idt}
+${body}
+${foot}
+Teks yang boleh muncul di gambar (Bahasa Indonesia baku, ejaan persis seperti tertulis, huruf besar dan mudah dibaca, jangan menambah tulisan lain): ${tx.map(s=>`"${s}"`).join(" ; ")}`.replace(/\n\n/g,"\n");
+const pages=[];
+const add=(title,body,tx)=>pages.push({title,text:wrap(body,[...tx,...idTx,...(br?[br]:[])])});
+const lt=T.replace(/[^A-Za-z]/g,"").toUpperCase()||"A";
+const list=ak.length?(bd?Array.from({length:jml},(_,i)=>[ak[i%ak.length],Math.floor(i/ak.length)]):ak.map(i=>[i,0])):[];
+if(bd){const ben=["Mengenal "+T,"Melatih Motorik","Menambah Pengetahuan","Menumbuhkan Kreativitas"],tt="Lembar Kerja "+T,bj="Untuk Anak Usia "+a.u;
+add("Sampul",`HALAMAN SAMPUL: judul "${tt}" di papan kayu dengan pita; lencana usia "${bj}"; ilustrasi tokoh atau tema ${T} besar di tengah; kolom nama; 4 ikon manfaat berjajar di bawah dengan label ${ben.map(s=>`"${s}"`).join(", ")}; ${brn?`logo brand di kanan atas bertuliskan "${brn}"`:"tanpa logo brand"}.`,[tt,bj,...ben,...(brn?[brn]:[])])}
+list.forEach(([i,v])=>{const c={T,A,a,po,bl,v,L:lt[v%lt.length]},r=ACT[i](c);
+add(AK[i].split(" (")[0]+(v?` (variasi ${v+1})`:""),`HALAMAN: ${r.t}. Tata letak: ${r.d}${v?" Gunakan gambar, susunan, dan huruf atau angka yang berbeda dari halaman sebelumnya.":""}`,[r.t,...r.x])});
+if(kunci&&list.length)add("Kunci Jawaban",`HALAMAN KUNCI JAWABAN untuk guru dan orang tua: judul "Kunci Jawaban", subjudul "Untuk Guru dan Orang Tua"; kisi miniatur ${list.length} halaman isi bernomor, jawaban ditandai ${po?"garis tebal":"warna merah"}: ${list.map(([i],n)=>`Halaman ${n+1} (${AK[i].split(" (")[0]})`).join("; ")}. Halaman tanpa jawaban pasti (mewarnai, kreativitas) cukup diberi tulisan "bebas".`,["Kunci Jawaban","Untuk Guru dan Orang Tua",...list.map((_,n)=>"Halaman "+(n+1)),"bebas"]);
+PG=pages;
+$("#cnt").textContent=pages.length?`${pages.length} prompt: 1 prompt = 1 halaman. Salin satu per satu.`:"Pilih minimal satu jenis aktivitas.";
+$("#cards").innerHTML=pages.map((p,i)=>`<div class="pg"><h3>Halaman ${i+1}: ${esc(p.title)}</h3><textarea readonly rows="8" aria-label="Prompt halaman ${i+1}">${esc(p.text)}</textarea><button data-i="${i}">Salin halaman ${i+1}</button></div>`).join("")}
+const cpy=async t=>{try{await navigator.clipboard.writeText(t);$("#st").textContent="Tersalin!"}catch(e){$("#st").textContent="Gagal menyalin, pilih teks lalu salin manual"}setTimeout(()=>$("#st").textContent="",2500)};
+const allTxt=()=>PG.map((p,i)=>`===== HALAMAN ${i+1}: ${p.title} =====\n${p.text}`).join("\n\n");
+$("#cards").onclick=e=>{const b=e.target.closest("button[data-i]");if(b)cpy(PG[+b.dataset.i].text)};
+$("#cp").onclick=()=>cpy(allTxt());
+$("#dl").onclick=()=>{const a=document.createElement("a");a.href="data:text/plain;charset=utf-8,"+encodeURIComponent(allTxt());a.download="prompt-worksheet.txt";a.click()};
+document.addEventListener("input",e=>{if(e.target.id=="usia")renderTa();$("#tb").classList.toggle("on",val("tm")=="b");$("#ta").classList.toggle("on",val("tm")=="a");$("#blk").classList.toggle("on",val("gy")=="b");$("#brb").classList.toggle("on",val("br")=="y");$("#bdb").classList.toggle("on",val("bd")=="y");build()});
+renderTa();build();
+</script>
+</body>
+</html>
